@@ -1,0 +1,1316 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "(1) كتاب الطهارة (أحكام الوضوء) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "rnjN1lvonq0",
+  "dauer_s": 2567,
+  "datei": "vortraege/001-1.md",
+  "rohdaten": "rohdaten/001-1.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "(2) كتاب الطهارة (أحكام الغسل) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "y_2iEsa0FLk",
+  "dauer_s": 1388,
+  "datei": "vortraege/002-2.md",
+  "rohdaten": "rohdaten/002-2.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "(3) كتاب الطهارة (أحكام المياه) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "KZhFPQWNV5o",
+  "dauer_s": 3132,
+  "datei": "vortraege/003-3.md",
+  "rohdaten": "rohdaten/003-3.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "(4) كتاب الطهارة (أحكام التيمم) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "d5cncLN26_g",
+  "dauer_s": 1939,
+  "datei": "vortraege/004-4.md",
+  "rohdaten": "rohdaten/004-4.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "(5) كتاب الطهارة (مباحث المياه) الفقرة المنسية ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "yTVu3zrbl7w",
+  "dauer_s": 934,
+  "datei": "vortraege/005-5.md",
+  "rohdaten": "rohdaten/005-5.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "(6) كتاب الطهارة (أحكام المسح على الخفين) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "H65xtPWVe84",
+  "dauer_s": 1461,
+  "datei": "vortraege/006-6.md",
+  "rohdaten": "rohdaten/006-6.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "(7) كتاب الطهارة (أحكام الحيض والنفاس) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "NgJllW55z7o",
+  "dauer_s": 2214,
+  "datei": "vortraege/007-7.md",
+  "rohdaten": "rohdaten/007-7.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "(8) كتاب الطهارة (أحكام الأنجاس) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "Z16ha1My044",
+  "dauer_s": 1418,
+  "datei": "vortraege/008-8.md",
+  "rohdaten": "rohdaten/008-8.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "(9) كتاب الصلاة (أوقات الصلاة وباب الأذان) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "-kiUxNoO35c",
+  "dauer_s": 1427,
+  "datei": "vortraege/009-9.md",
+  "rohdaten": "rohdaten/009-9.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "(10) كتاب الصلاة (شروط الصلاة وصفتها) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "PmYUYJZMVlM",
+  "dauer_s": 2047,
+  "datei": "vortraege/010-10.md",
+  "rohdaten": "rohdaten/010-10.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 11,
+  "titel": "(11) كتاب الصلاة (صلاة الوتر وباب الإمامة والجماعة ومكروهات الصلاة) ⧸ مختصر القدوري",
+  "video_id": "H_KSbELfoBM",
+  "dauer_s": 2028,
+  "datei": "vortraege/011-11.md",
+  "rohdaten": "rohdaten/011-11.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 12,
+  "titel": "(12) كتاب الصلاة (مبطلاتها وقضاء الفوائت) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "5vhpGVjY3qw",
+  "dauer_s": 1530,
+  "datei": "vortraege/012-12.md",
+  "rohdaten": "rohdaten/012-12.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 13,
+  "titel": "(13) كتاب الصلاة (الأوقات المكروهة والنوافل) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "bSt-3jGLiTw",
+  "dauer_s": 1331,
+  "datei": "vortraege/013-13.md",
+  "rohdaten": "rohdaten/013-13.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 14,
+  "titel": "(14) كتاب الصلاة (باب سجود السهو) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "gmqokWCHWJ8",
+  "dauer_s": 1415,
+  "datei": "vortraege/014-14.md",
+  "rohdaten": "rohdaten/014-14.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 15,
+  "titel": "(15) كتاب الصلاة (صلاة المريض وسجود التلاوة) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "gB4rzLpeD1g",
+  "dauer_s": 1426,
+  "datei": "vortraege/015-15.md",
+  "rohdaten": "rohdaten/015-15.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 16,
+  "titel": "(16) كتاب الصلاة (صلاة المسافر) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "wIgcyEd4QQI",
+  "dauer_s": 1669,
+  "datei": "vortraege/016-16.md",
+  "rohdaten": "rohdaten/016-16.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 17,
+  "titel": "(17) كتاب الصلاة (صلاة الجمعة) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "PJBwZvehY4E",
+  "dauer_s": 1446,
+  "datei": "vortraege/017-17.md",
+  "rohdaten": "rohdaten/017-17.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 18,
+  "titel": "(18) كتاب الصلاة (صلاة العيدين والكسوف والاستسقاء) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "VaooKomfsWE",
+  "dauer_s": 1264,
+  "datei": "vortraege/018-18.md",
+  "rohdaten": "rohdaten/018-18.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 19,
+  "titel": "(19) كتاب الصلاة (صلاة الخوف وباب الجنائز) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "mygTh3E9EwY",
+  "dauer_s": 1477,
+  "datei": "vortraege/019-19.md",
+  "rohdaten": "rohdaten/019-19.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 20,
+  "titel": "(20) كتاب الصلاة (باب الجنائز وباب الشهيد والصلاة في جوف الكعبة)⧸ مختصر القدوري⧸ الشيخ أدهم العاسمي",
+  "video_id": "3DG39N7685s",
+  "dauer_s": 1371,
+  "datei": "vortraege/020-20.md",
+  "rohdaten": "rohdaten/020-20.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 21,
+  "titel": "(21) كتاب الزكاة (باب وجوب الزكاة)⧸ مختصر القدوري⧸ الشيخ أدهم العاسمي",
+  "video_id": "I3BCcF71UrA",
+  "dauer_s": 1171,
+  "datei": "vortraege/021-21.md",
+  "rohdaten": "rohdaten/021-21.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 22,
+  "titel": "(22) كتاب الزكاة (باب زكاة الإبل والبقر والغنم والخيل)⧸ مختصر القدوري⧸ الشيخ أدهم العاسمي",
+  "video_id": "uIAD6UeGOG8",
+  "dauer_s": 1710,
+  "datei": "vortraege/022-22.md",
+  "rohdaten": "rohdaten/022-22.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 23,
+  "titel": "(23) كتاب الزكاة (باب زكاة الذهب والفضة والعروض)⧸ مختصر القدوري⧸ الشيخ أدهم العاسمي",
+  "video_id": "ypxEZJ-MrBE",
+  "dauer_s": 1557,
+  "datei": "vortraege/023-23.md",
+  "rohdaten": "rohdaten/023-23.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 24,
+  "titel": "(24) كتاب الزكاة (زكاة الزروع والثمار)⧸ مختصر القدوري⧸ الشيخ أدهم العاسمي",
+  "video_id": "GVqewLuChCk",
+  "dauer_s": 1012,
+  "datei": "vortraege/024-24.md",
+  "rohdaten": "rohdaten/024-24.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 25,
+  "titel": "(25) كتاب الزكاة (باب من يجوز دفع الزكاة إليه ومن لا يجوز)⧸ مختصر القدوري⧸ الشيخ أدهم العاسمي",
+  "video_id": "Xz39yjJHZx8",
+  "dauer_s": 1406,
+  "datei": "vortraege/025-25.md",
+  "rohdaten": "rohdaten/025-25.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 26,
+  "titel": "(26) كتاب الزكاة (باب صدقة الفطر)⧸ مختصر القدوري⧸ الشيخ أدهم العاسمي",
+  "video_id": "w67Sa51mkG0",
+  "dauer_s": 1009,
+  "datei": "vortraege/026-26.md",
+  "rohdaten": "rohdaten/026-26.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 27,
+  "titel": "(27) كتاب الصوم (التماس هلال رمضان وما لا يفسد الصوم ومفسدات الصوم)⧸ مختصر القدوري",
+  "video_id": "qJh582pP31k",
+  "dauer_s": 1322,
+  "datei": "vortraege/027-27.md",
+  "rohdaten": "rohdaten/027-27.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 28,
+  "titel": "(28) كتاب الصوم (ما يكره للصائم - من يجوز له الفطر - من مات وعليه صوم - باب الإعتكاف)⧸ مختصر القدوري",
+  "video_id": "prbyJvCiz3g",
+  "dauer_s": 1364,
+  "datei": "vortraege/028-28.md",
+  "rohdaten": "rohdaten/028-28.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 29,
+  "titel": "(29) كتاب الحج (مواقيت الإحرام _ كيفية الإحرام)⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "ieYcUVslK40",
+  "dauer_s": 1424,
+  "datei": "vortraege/029-29.md",
+  "rohdaten": "rohdaten/029-29.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 30,
+  "titel": "(30) كتاب الحج (أفعال الحج - السعي - الوقوف بعرفة)⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "NQAREN3tdAY",
+  "dauer_s": 1081,
+  "datei": "vortraege/030-30.md",
+  "rohdaten": "rohdaten/030-30.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 31,
+  "titel": "(31) كتاب الحج (جمرة العقبة - طواف الزيارة)⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "UAgLmFB56u0",
+  "dauer_s": 889,
+  "datei": "vortraege/031-31.md",
+  "rohdaten": "rohdaten/031-31.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 32,
+  "titel": "(32) كتاب الحج (باب القران - باب التمتع - أشهر الحج)⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "_hWjuOhyaPg",
+  "dauer_s": 976,
+  "datei": "vortraege/032-32.md",
+  "rohdaten": "rohdaten/032-32.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 33,
+  "titel": "(33) كتاب الحج (باب الجنايات)⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "5SmaWYVQ6Xg",
+  "dauer_s": 1435,
+  "datei": "vortraege/033-33.md",
+  "rohdaten": "rohdaten/033-33.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 34,
+  "titel": "(34) كتاب الحج (باب إحصار وباب الفوات وباب الهدي)⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "0ZILaIrFUk8",
+  "dauer_s": 1572,
+  "datei": "vortraege/034-34.md",
+  "rohdaten": "rohdaten/034-34.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 35,
+  "titel": "(35) كتاب البيوع (1)⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "JuM8ufjknfE",
+  "dauer_s": 1338,
+  "datei": "vortraege/035-35-1.md",
+  "rohdaten": "rohdaten/035-35-1.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 36,
+  "titel": "(36) كتاب البيوع (2)⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "nULNORc19aM",
+  "dauer_s": 1913,
+  "datei": "vortraege/036-36-2.md",
+  "rohdaten": "rohdaten/036-36-2.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 37,
+  "titel": "(37) Book of Sales (Chapter on Option of Condition) ⧸ Mukhtasar al-Quduri ⧸ Sheikh Adham al-Asimi",
+  "video_id": "4b13sdT3Qmg",
+  "dauer_s": 1010,
+  "datei": "vortraege/037-37-book-of-sales-chapter-on-option-of-condition-mukhtasar-al.md",
+  "rohdaten": "rohdaten/037-37-book-of-sales-chapter-on-option-of-condition-mukhtasar-al.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 38,
+  "titel": "(38) كتاب البيوع (باب خيار الرئية)⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "SjanJb_mBHs",
+  "dauer_s": 1180,
+  "datei": "vortraege/038-38.md",
+  "rohdaten": "rohdaten/038-38.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 39,
+  "titel": "(39) كتاب البيوع (باب خيار العيب)⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "SAI1Z_Je1cM",
+  "dauer_s": 1001,
+  "datei": "vortraege/039-39.md",
+  "rohdaten": "rohdaten/039-39.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 40,
+  "titel": "(40) كتاب البيوع (باب البيع الفاسد والباطل)⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "eEVqDXLy8E4",
+  "dauer_s": 1594,
+  "datei": "vortraege/040-40.md",
+  "rohdaten": "rohdaten/040-40.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 41,
+  "titel": "(41) كتاب البيوع (البيع المكروه والإقالة) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "2J9EumWcx6g",
+  "dauer_s": 1563,
+  "datei": "vortraege/041-41.md",
+  "rohdaten": "rohdaten/041-41.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 42,
+  "titel": "(42) كتاب البيوع (المرابحة والتولية)⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "5hOq3yvB_2g",
+  "dauer_s": 1957,
+  "datei": "vortraege/042-42.md",
+  "rohdaten": "rohdaten/042-42.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 43,
+  "titel": "(43) كتاب البيوع (باب الربا 1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "WLaEfpb_vGo",
+  "dauer_s": 1220,
+  "datei": "vortraege/043-43-1.md",
+  "rohdaten": "rohdaten/043-43-1.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 44,
+  "titel": "(44) كتاب البيوع (باب الربا 2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "Tevr8tfuN9A",
+  "dauer_s": 1105,
+  "datei": "vortraege/044-44-2.md",
+  "rohdaten": "rohdaten/044-44-2.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 45,
+  "titel": "(45) كتاب البيوع (باب بيع السلم) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "Yp9T8Q84QmQ",
+  "dauer_s": 1409,
+  "datei": "vortraege/045-45.md",
+  "rohdaten": "rohdaten/045-45.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 46,
+  "titel": "(46) كتاب البيوع (باب الصرف 1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "jFsXhKv6AYM",
+  "dauer_s": 1287,
+  "datei": "vortraege/046-46-1.md",
+  "rohdaten": "rohdaten/046-46-1.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 47,
+  "titel": "(47) كتاب البيوع (باب الصرف 2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "JVXnfi2eb0w",
+  "dauer_s": 1188,
+  "datei": "vortraege/047-47-2.md",
+  "rohdaten": "rohdaten/047-47-2.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 48,
+  "titel": "(48) كتاب البيوع (باب الرهن 1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "61t2XAoC1kc",
+  "dauer_s": 1394,
+  "datei": "vortraege/048-48-1.md",
+  "rohdaten": "rohdaten/048-48-1.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 49,
+  "titel": "(49) كتاب البيوع (باب الرهن 2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "KhJz9r61YoE",
+  "dauer_s": 1519,
+  "datei": "vortraege/049-49-2.md",
+  "rohdaten": "rohdaten/049-49-2.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 50,
+  "titel": "(50) كتاب البيوع (باب الرهن 3) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "e6HRCYflSLA",
+  "dauer_s": 1064,
+  "datei": "vortraege/050-50-3.md",
+  "rohdaten": "rohdaten/050-50-3.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 51,
+  "titel": "(51) كتاب الحجر (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "6OJWWahQaKU",
+  "dauer_s": 1418,
+  "datei": "vortraege/051-51-1.md",
+  "rohdaten": "rohdaten/051-51-1.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 52,
+  "titel": "(52) كتاب الحجر (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "lpPKYtZRjL8",
+  "dauer_s": 1424,
+  "datei": "vortraege/052-52-2.md",
+  "rohdaten": "rohdaten/052-52-2.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 53,
+  "titel": "(53) كتاب الإقرار (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "vNKh4q5s4zU",
+  "dauer_s": 1670,
+  "datei": "vortraege/053-53-1.md",
+  "rohdaten": "rohdaten/053-53-1.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 54,
+  "titel": "(54) كتاب الإقرار (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "Xx40zySwdIg",
+  "dauer_s": 1451,
+  "datei": "vortraege/054-54-2.md",
+  "rohdaten": "rohdaten/054-54-2.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 55,
+  "titel": "(55) كتاب الإجارة (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "nDhImfqYpqc",
+  "dauer_s": 1665,
+  "datei": "vortraege/055-55-1.md",
+  "rohdaten": "rohdaten/055-55-1.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 56,
+  "titel": "(56) كتاب الإجارة (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "inGm8OF1EBQ",
+  "dauer_s": 1371,
+  "datei": "vortraege/056-56-2.md",
+  "rohdaten": "rohdaten/056-56-2.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 57,
+  "titel": "(57) كتاب الإجارة (3) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "sERjcjlfuqc",
+  "dauer_s": 1429,
+  "datei": "vortraege/057-57-3.md",
+  "rohdaten": "rohdaten/057-57-3.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 58,
+  "titel": "(58) كتاب الشفعة (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "50dL5eJCXps",
+  "dauer_s": 1586,
+  "datei": "vortraege/058-58-1.md",
+  "rohdaten": "rohdaten/058-58-1.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 59,
+  "titel": "(59) كتاب الشفعة (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "CKWogbpCSUs",
+  "dauer_s": 1337,
+  "datei": "vortraege/059-59-2.md",
+  "rohdaten": "rohdaten/059-59-2.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 60,
+  "titel": "(60) كتاب الشفعة (3) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "QuJJCfs0xB4",
+  "dauer_s": 1455,
+  "datei": "vortraege/060-60-3.md",
+  "rohdaten": "rohdaten/060-60-3.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 61,
+  "titel": "(61) كتاب الشّركة (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "ZfPAVUO6RTM",
+  "dauer_s": 1094,
+  "datei": "vortraege/061-61-1.md",
+  "rohdaten": "rohdaten/061-61-1.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 62,
+  "titel": "(62) كتاب الشّركة (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "nTmB4GC9u3E",
+  "dauer_s": 1123,
+  "datei": "vortraege/062-62-2.md",
+  "rohdaten": "rohdaten/062-62-2.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 63,
+  "titel": "(63) كتاب الشّركة (3) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "-3PVoR7YaRA",
+  "dauer_s": 995,
+  "datei": "vortraege/063-63-3.md",
+  "rohdaten": "rohdaten/063-63-3.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 64,
+  "titel": "(64) كتاب المضاربة (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "u-gvQyGqoYo",
+  "dauer_s": 1458,
+  "datei": "vortraege/064-64-1.md",
+  "rohdaten": "rohdaten/064-64-1.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 65,
+  "titel": "(65) كتاب المضاربة (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "fze0ZDq_MDs",
+  "dauer_s": 1317,
+  "datei": "vortraege/065-65-2.md",
+  "rohdaten": "rohdaten/065-65-2.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 66,
+  "titel": "(66) كتاب الوكالة (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "Io7HkXkuFQE",
+  "dauer_s": 1681,
+  "datei": "vortraege/066-66-1.md",
+  "rohdaten": "rohdaten/066-66-1.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 67,
+  "titel": "(67) كتاب الوكالة (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "MXpvr1q9kTA",
+  "dauer_s": 1616,
+  "datei": "vortraege/067-67-2.md",
+  "rohdaten": "rohdaten/067-67-2.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 68,
+  "titel": "(68) كتاب الوكالة (3) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "Gva9vpxFEg8",
+  "dauer_s": 1370,
+  "datei": "vortraege/068-68-3.md",
+  "rohdaten": "rohdaten/068-68-3.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 69,
+  "titel": "(69) كتاب الكفالة (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "_ahAowwNQVw",
+  "dauer_s": 1415,
+  "datei": "vortraege/069-69-1.md",
+  "rohdaten": "rohdaten/069-69-1.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 70,
+  "titel": "(70) كتاب الكفالة (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "03MiCE2jHkE",
+  "dauer_s": 1054,
+  "datei": "vortraege/070-70-2.md",
+  "rohdaten": "rohdaten/070-70-2.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 71,
+  "titel": "(71) كتاب الحوالة ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "sfQJislgTNM",
+  "dauer_s": 1029,
+  "datei": "vortraege/071-71.md",
+  "rohdaten": "rohdaten/071-71.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 72,
+  "titel": "(72) كتاب الصلح (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "4uT9B6JdYgM",
+  "dauer_s": 1341,
+  "datei": "vortraege/072-72-1.md",
+  "rohdaten": "rohdaten/072-72-1.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 73,
+  "titel": "(73) كتاب الصلح (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "eiPbqptZsOg",
+  "dauer_s": 1619,
+  "datei": "vortraege/073-73-2.md",
+  "rohdaten": "rohdaten/073-73-2.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 74,
+  "titel": "(74) كتاب الصلح (3) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "bkX1GNhoQ6A",
+  "dauer_s": 1287,
+  "datei": "vortraege/074-74-3.md",
+  "rohdaten": "rohdaten/074-74-3.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 75,
+  "titel": "(75) كتاب الهبة (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "54joLgthqMU",
+  "dauer_s": 1485,
+  "datei": "vortraege/075-75-1.md",
+  "rohdaten": "rohdaten/075-75-1.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 76,
+  "titel": "(76) كتاب الهبة (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "2WGWDOfhLEU",
+  "dauer_s": 1711,
+  "datei": "vortraege/076-76-2.md",
+  "rohdaten": "rohdaten/076-76-2.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 77,
+  "titel": "(77) كتاب الوقف ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "8VEAHOtw3Cg",
+  "dauer_s": 1669,
+  "datei": "vortraege/077-77.md",
+  "rohdaten": "rohdaten/077-77.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 78,
+  "titel": "(78) كتاب الغصب (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "zBmmjr56z1A",
+  "dauer_s": 1408,
+  "datei": "vortraege/078-78-1.md",
+  "rohdaten": "rohdaten/078-78-1.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 79,
+  "titel": "(79) كتاب الغصب (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "vOS8F9LXiEE",
+  "dauer_s": 1058,
+  "datei": "vortraege/079-79-2.md",
+  "rohdaten": "rohdaten/079-79-2.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 80,
+  "titel": "(80) كتاب الوديعة ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "3G4OD5JZsng",
+  "dauer_s": 883,
+  "datei": "vortraege/080-80.md",
+  "rohdaten": "rohdaten/080-80.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 81,
+  "titel": "(81) كتاب العَارِية ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "cGd_Ek9D2sg",
+  "dauer_s": 1015,
+  "datei": "vortraege/081-81.md",
+  "rohdaten": "rohdaten/081-81.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 82,
+  "titel": "(82) كتاب اللَّقِيطِ واللُّقطَة ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "GwbvTseeYMw",
+  "dauer_s": 1382,
+  "datei": "vortraege/082-82.md",
+  "rohdaten": "rohdaten/082-82.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 83,
+  "titel": "(83) كتاب الخنثى والمفقود والإباق ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "e_O1TisoY_U",
+  "dauer_s": 1370,
+  "datei": "vortraege/083-83.md",
+  "rohdaten": "rohdaten/083-83.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 84,
+  "titel": "(84) كتاب إحياء الموات ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "aWxA56_vrcY",
+  "dauer_s": 1220,
+  "datei": "vortraege/084-84.md",
+  "rohdaten": "rohdaten/084-84.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 85,
+  "titel": "(85) كتاب المأذون ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "sx8-38z8NaI",
+  "dauer_s": 1517,
+  "datei": "vortraege/085-85.md",
+  "rohdaten": "rohdaten/085-85.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 86,
+  "titel": "(86) كتاب المزارعة والمساقاة ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "zv-F9ZB0FJw",
+  "dauer_s": 1152,
+  "datei": "vortraege/086-86.md",
+  "rohdaten": "rohdaten/086-86.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 87,
+  "titel": "(87) كتاب النكاح (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "xoJujCkKE1E",
+  "dauer_s": 1642,
+  "datei": "vortraege/087-87-1.md",
+  "rohdaten": "rohdaten/087-87-1.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 88,
+  "titel": "(88) كتاب النكاح (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "0GsGQARugcY",
+  "dauer_s": 1345,
+  "datei": "vortraege/088-88-2.md",
+  "rohdaten": "rohdaten/088-88-2.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 89,
+  "titel": "(89) كتاب النكاح (3) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "vL0H85LkXsQ",
+  "dauer_s": 1226,
+  "datei": "vortraege/089-89-3.md",
+  "rohdaten": "rohdaten/089-89-3.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 90,
+  "titel": "(90) كتاب النكاح (4) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "sQU92arU7TU",
+  "dauer_s": 1321,
+  "datei": "vortraege/090-90-4.md",
+  "rohdaten": "rohdaten/090-90-4.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 91,
+  "titel": "(91) كتاب النكاح (5) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "jeiEaHWaykM",
+  "dauer_s": 1150,
+  "datei": "vortraege/091-91-5.md",
+  "rohdaten": "rohdaten/091-91-5.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 92,
+  "titel": "(92) كتاب الرضاع ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "PDM7qft-D38",
+  "dauer_s": 1041,
+  "datei": "vortraege/092-92.md",
+  "rohdaten": "rohdaten/092-92.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 93,
+  "titel": "(93)  كتاب الطلاق (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "y3k89hBJEX4",
+  "dauer_s": 1286,
+  "datei": "vortraege/093-93-1.md",
+  "rohdaten": "rohdaten/093-93-1.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 94,
+  "titel": "(94)  كتاب الطلاق (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "qEsZnesWdwI",
+  "dauer_s": 1207,
+  "datei": "vortraege/094-94-2.md",
+  "rohdaten": "rohdaten/094-94-2.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 95,
+  "titel": "(95)  كتاب الطلاق (3) الرجعة (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "QjTU34OcOGk",
+  "dauer_s": 1110,
+  "datei": "vortraege/095-95-3-1.md",
+  "rohdaten": "rohdaten/095-95-3-1.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 96,
+  "titel": "(96) الرجعة (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "bf5tsFAMDq4",
+  "dauer_s": 702,
+  "datei": "vortraege/096-96-2.md",
+  "rohdaten": "rohdaten/096-96-2.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 97,
+  "titel": "(97) كتاب الإيلاء ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "0RguuDqZXL4",
+  "dauer_s": 915,
+  "datei": "vortraege/097-97.md",
+  "rohdaten": "rohdaten/097-97.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 98,
+  "titel": "(98) كتاب الخلع ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "dwFd1Vlm100",
+  "dauer_s": 921,
+  "datei": "vortraege/098-98.md",
+  "rohdaten": "rohdaten/098-98.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 99,
+  "titel": "(99) كتاب الظهار ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "VRHPFCbVLZU",
+  "dauer_s": 1324,
+  "datei": "vortraege/099-99.md",
+  "rohdaten": "rohdaten/099-99.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 100,
+  "titel": "(100) كتاب اللعان ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "xNJLMbsAUk0",
+  "dauer_s": 1131,
+  "datei": "vortraege/100-100.md",
+  "rohdaten": "rohdaten/100-100.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 101,
+  "titel": "(101) كتاب العدة (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "NXJLwUxHrBI",
+  "dauer_s": 904,
+  "datei": "vortraege/101-101-1.md",
+  "rohdaten": "rohdaten/101-101-1.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 102,
+  "titel": "(102) كتاب العدة (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "vrCewkxGknc",
+  "dauer_s": 1323,
+  "datei": "vortraege/102-102-2.md",
+  "rohdaten": "rohdaten/102-102-2.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 103,
+  "titel": "(103) كتاب النفقات ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "zSDrAptSvys",
+  "dauer_s": 1424,
+  "datei": "vortraege/103-103.md",
+  "rohdaten": "rohdaten/103-103.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 104,
+  "titel": "(104) كتاب الحضانة ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "bAcXNlChIHk",
+  "dauer_s": 1442,
+  "datei": "vortraege/104-104.md",
+  "rohdaten": "rohdaten/104-104.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 105,
+  "titel": "(105) كتاب العتق ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "GwUDxy6DRxw",
+  "dauer_s": 1274,
+  "datei": "vortraege/105-105.md",
+  "rohdaten": "rohdaten/105-105.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 106,
+  "titel": "(106) كتابُ التدبير والاستيلاد ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "szJ51nzyuzA",
+  "dauer_s": 1076,
+  "datei": "vortraege/106-106.md",
+  "rohdaten": "rohdaten/106-106.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 107,
+  "titel": "(107) كتابُ المكاتب ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "Hp5DsuWUErE",
+  "dauer_s": 1887,
+  "datei": "vortraege/107-107.md",
+  "rohdaten": "rohdaten/107-107.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 108,
+  "titel": "(108) كتابُ الولاء ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "cRB7L7hi9M4",
+  "dauer_s": 1118,
+  "datei": "vortraege/108-108.md",
+  "rohdaten": "rohdaten/108-108.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 109,
+  "titel": "(109) كتابُ الجنايات (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "XBrDYLGO5Bw",
+  "dauer_s": 1128,
+  "datei": "vortraege/109-109-1.md",
+  "rohdaten": "rohdaten/109-109-1.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 110,
+  "titel": "(110) كتابُ الجنايات (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "O4K1dgkAgq8",
+  "dauer_s": 1133,
+  "datei": "vortraege/110-110-2.md",
+  "rohdaten": "rohdaten/110-110-2.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 111,
+  "titel": "(111) كتابُ الديات (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "HweczthXqb4",
+  "dauer_s": 1428,
+  "datei": "vortraege/111-111-1.md",
+  "rohdaten": "rohdaten/111-111-1.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 112,
+  "titel": "(112) كتابُ الديات (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "ElvipCVsjpc",
+  "dauer_s": 862,
+  "datei": "vortraege/112-112-2.md",
+  "rohdaten": "rohdaten/112-112-2.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 113,
+  "titel": "(113) كتابُ الديات (3) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "kbQGa1jlils",
+  "dauer_s": 839,
+  "datei": "vortraege/113-113-3.md",
+  "rohdaten": "rohdaten/113-113-3.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 114,
+  "titel": "(114) كتابُ القسامة ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "MPnTYEBS68o",
+  "dauer_s": 1085,
+  "datei": "vortraege/114-114.md",
+  "rohdaten": "rohdaten/114-114.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 115,
+  "titel": "(115) كتابُ المعاقل ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "IVR6YWizZ-g",
+  "dauer_s": 572,
+  "datei": "vortraege/115-115.md",
+  "rohdaten": "rohdaten/115-115.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 116,
+  "titel": "(116) حدُّ الزنا ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "w6syzDavvEQ",
+  "dauer_s": 1581,
+  "datei": "vortraege/116-116.md",
+  "rohdaten": "rohdaten/116-116.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 117,
+  "titel": "(117) حدُّ الشرب و القذف ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "VfMnVSvS51I",
+  "dauer_s": 1207,
+  "datei": "vortraege/117-117.md",
+  "rohdaten": "rohdaten/117-117.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 118,
+  "titel": "(118) حدُّ السرقة ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "pvUi0nR0O0I",
+  "dauer_s": 1461,
+  "datei": "vortraege/118-118.md",
+  "rohdaten": "rohdaten/118-118.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 119,
+  "titel": "(119) حدُّ قطع الطريق + كتاب الأشربة ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "84xerZCq2oY",
+  "dauer_s": 835,
+  "datei": "vortraege/119-119.md",
+  "rohdaten": "rohdaten/119-119.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 120,
+  "titel": "(120) كتاب الصيد و الذبائح (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "bWfO-dPLdEc",
+  "dauer_s": 1372,
+  "datei": "vortraege/120-120-1.md",
+  "rohdaten": "rohdaten/120-120-1.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 121,
+  "titel": "(122) كتاب الأضحية ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "pe42n0hhaMY",
+  "dauer_s": 788,
+  "datei": "vortraege/121-122.md",
+  "rohdaten": "rohdaten/121-122.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 122,
+  "titel": "(121) كتاب الصيد و الذبائح (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "pOkoZY6PdjA",
+  "dauer_s": 1040,
+  "datei": "vortraege/122-121-2.md",
+  "rohdaten": "rohdaten/122-121-2.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 123,
+  "titel": "(123) كتاب الأيمان (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "LLlHL1YIL-s",
+  "dauer_s": 1252,
+  "datei": "vortraege/123-123-1.md",
+  "rohdaten": "rohdaten/123-123-1.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 124,
+  "titel": "(124) كتاب الأيمان (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "EijdBppy-ok",
+  "dauer_s": 1213,
+  "datei": "vortraege/124-124-2.md",
+  "rohdaten": "rohdaten/124-124-2.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 125,
+  "titel": "(125) كتاب الأيمان (3) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "8FOic97Zews",
+  "dauer_s": 1012,
+  "datei": "vortraege/125-125-3.md",
+  "rohdaten": "rohdaten/125-125-3.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 126,
+  "titel": "(126) كتاب الدعوى (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "9AHW18-su9U",
+  "dauer_s": 1012,
+  "datei": "vortraege/126-126-1.md",
+  "rohdaten": "rohdaten/126-126-1.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 127,
+  "titel": "(127) كتاب الدعوى (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "yCLO_n5B30o",
+  "dauer_s": 1119,
+  "datei": "vortraege/127-127-2.md",
+  "rohdaten": "rohdaten/127-127-2.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 128,
+  "titel": "(128) كتاب الدعوى (3) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "DXQ3kNdK0FE",
+  "dauer_s": 784,
+  "datei": "vortraege/128-128-3.md",
+  "rohdaten": "rohdaten/128-128-3.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 129,
+  "titel": "(129) كتاب الشهادات (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "oTjYZmSa8QA",
+  "dauer_s": 1176,
+  "datei": "vortraege/129-129-1.md",
+  "rohdaten": "rohdaten/129-129-1.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 130,
+  "titel": "(130) كتاب الشهادات (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "HNCW2hZiC-Y",
+  "dauer_s": 1147,
+  "datei": "vortraege/130-130-2.md",
+  "rohdaten": "rohdaten/130-130-2.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 131,
+  "titel": "(131) كتاب الشهادات (3) والرجوع عن الشهادات ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "uC0OEHZNjBk",
+  "dauer_s": 1207,
+  "datei": "vortraege/131-131-3.md",
+  "rohdaten": "rohdaten/131-131-3.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 132,
+  "titel": "(132) أدب القاضي (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "MtsYtj1h0qs",
+  "dauer_s": 1209,
+  "datei": "vortraege/132-132-1.md",
+  "rohdaten": "rohdaten/132-132-1.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 133,
+  "titel": "(133) أدب القاضي (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "yEiCNJqIoK0",
+  "dauer_s": 1004,
+  "datei": "vortraege/133-133-2.md",
+  "rohdaten": "rohdaten/133-133-2.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 134,
+  "titel": "(134) كتاب القسمة ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "Ri9LBv_MRkA",
+  "dauer_s": 2058,
+  "datei": "vortraege/134-134.md",
+  "rohdaten": "rohdaten/134-134.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 135,
+  "titel": "(135) كتاب الإكراه ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "yUP4B0VzIXo",
+  "dauer_s": 921,
+  "datei": "vortraege/135-135.md",
+  "rohdaten": "rohdaten/135-135.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 136,
+  "titel": "(136) كتاب السير (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "ue2lWdGoX0Q",
+  "dauer_s": 1222,
+  "datei": "vortraege/136-136-1.md",
+  "rohdaten": "rohdaten/136-136-1.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 137,
+  "titel": "(137) كتاب السير (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "Cq9stmz8W2s",
+  "dauer_s": 1072,
+  "datei": "vortraege/137-137-2.md",
+  "rohdaten": "rohdaten/137-137-2.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 138,
+  "titel": "(138) كتاب السير (3) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "HMfDsZp0P0Y",
+  "dauer_s": 1145,
+  "datei": "vortraege/138-138-3.md",
+  "rohdaten": "rohdaten/138-138-3.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 139,
+  "titel": "(139) كتاب السير (4) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "Gd26gyC7kfk",
+  "dauer_s": 1022,
+  "datei": "vortraege/139-139-4.md",
+  "rohdaten": "rohdaten/139-139-4.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 140,
+  "titel": "(140) أحكام المرتد ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "3K52F1DvRRU",
+  "dauer_s": 802,
+  "datei": "vortraege/140-140.md",
+  "rohdaten": "rohdaten/140-140.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 141,
+  "titel": "(141) الحظر والإباحة ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "yoPe1ADdPhc",
+  "dauer_s": 1552,
+  "datei": "vortraege/141-141.md",
+  "rohdaten": "rohdaten/141-141.json",
+  "sammeldatei": "lesen/141-146.md"
+ },
+ {
+  "playlist_nr": 142,
+  "titel": "(142) الفرائض (1) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "proYaBiIYdo",
+  "dauer_s": 1311,
+  "datei": "vortraege/142-142-1.md",
+  "rohdaten": "rohdaten/142-142-1.json",
+  "sammeldatei": "lesen/141-146.md"
+ },
+ {
+  "playlist_nr": 143,
+  "titel": "(143) الفرائض (2) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "7cbYsTmBXCU",
+  "dauer_s": 1368,
+  "datei": "vortraege/143-143-2.md",
+  "rohdaten": "rohdaten/143-143-2.json",
+  "sammeldatei": "lesen/141-146.md"
+ },
+ {
+  "playlist_nr": 144,
+  "titel": "(144) الفرائض (3) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "wzSglWULDW0",
+  "dauer_s": 1232,
+  "datei": "vortraege/144-144-3.md",
+  "rohdaten": "rohdaten/144-144-3.json",
+  "sammeldatei": "lesen/141-146.md"
+ },
+ {
+  "playlist_nr": 145,
+  "titel": "(145) الفرائض (4) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "AfTMo1-LM3s",
+  "dauer_s": 1072,
+  "datei": "vortraege/145-145-4.md",
+  "rohdaten": "rohdaten/145-145-4.json",
+  "sammeldatei": "lesen/141-146.md"
+ },
+ {
+  "playlist_nr": 146,
+  "titel": "(146والأخير) الفرائض (5) ⧸ مختصر القدوري ⧸ الشيخ أدهم العاسمي",
+  "video_id": "m8jXrZgvTLo",
+  "dauer_s": 1069,
+  "datei": "vortraege/146-146-5.md",
+  "rohdaten": "rohdaten/146-146-5.json",
+  "sammeldatei": "lesen/141-146.md"
+ }
+]
